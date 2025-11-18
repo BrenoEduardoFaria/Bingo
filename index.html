@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizador de Bingo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Bingo Cantarino</h1>
+
+    <div class="display-area">
+        <div class="last-call" id="letra-display">--</div>
+        <div class="current-number" id="numero-display">--</div>
+    </div>
+
+    <div class="controls">
+        <button id="btn-sortear">Sortear Número</button>
+        <button id="btn-reiniciar">Novo Jogo</button>
+    </div>
+
+    <div class="bingo-board">
+        <div class="column col-b">
+            <div class="header">B <span class="range-info">(1-15)</span></div>
+            <div class="numbers-list" id="list-b"></div>
+        </div>
+
+        <div class="column col-i">
+            <div class="header">I <span class="range-info">(16-30)</span></div>
+            <div class="numbers-list" id="list-i"></div>
+        </div>
+
+        <div class="column col-n">
+            <div class="header">N <span class="range-info">(31-45)</span></div>
+            <div class="numbers-list" id="list-n"></div>
+        </div>
+
+        <div class="column col-g">
+            <div class="header">G <span class="range-info">(46-60)</span></div>
+            <div class="numbers-list" id="list-g"></div>
+        </div>
+
+        <div class="column col-o">
+            <div class="header">O <span class="range-info">(61-75)</span></div>
+            <div class="numbers-list" id="list-o"></div>
+        </div>
+    </div>
+
+    <audio id="som-bingo" src="https://www.soundjay.com/button/sounds/button-3.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
